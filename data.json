@@ -1,0 +1,464 @@
+{
+  "site": {
+    "name": "Ashish Pipaliya",
+    "brand": "Ashish",
+    "pageTitle": "Ashish Pipaliya | Business Development & Data Analytics",
+    "description": "Ashish Pipaliya - business development professional with 3+ years in the diamond export industry. Lead generation, client and order handling, team coordination, marketing and data analytics.",
+    "availability": "Open to Business Development opportunities",
+    "heroText": "{years} in the diamond export industry. I generate leads, handle clients and orders, coordinate teams and run marketing, backed by data analytics and automation that help the business grow.",
+    "photo": "Images/profile-cutout.png",
+    "resume": "https://drive.google.com/file/d/1D8MkdvILJe7jwfgx9OWR2OdAjaaNutPf/view?usp=sharing",
+    "email": "ashipipaliya123@gmail.com",
+    "location": "Surat, Gujarat, India",
+    "linkedin": "https://www.linkedin.com/in/ashish-pipaliya-16077718b/",
+    "linkedinLabel": "ashish-pipaliya",
+    "github": "https://github.com/ap-707",
+    "githubLabel": "ap-707",
+    "copyrightFrom": 2024,
+    "chips": [
+      {
+        "icon": "",
+        "value": "",
+        "label": "in diamond export"
+      },
+      {
+        "icon": "↗",
+        "value": "40%",
+        "label": "less manual work"
+      },
+      {
+        "icon": "🤝",
+        "value": "Leads → Orders",
+        "label": "client handling"
+      }
+    ]
+  },
+  "about": {
+    "heading": "Business growth, backed by data",
+    "paragraphs": [
+      "I'm a business development professional with <strong>{experience}</strong> of experience in the diamond export industry and a Master's in Data Science.",
+      "I handle clients end to end: generating leads, taking orders and working with the General Manager and the Manufacturing Unit Head to plan and deliver them. I also manage projects, train new team members, run team meetings and look after the company's social media and marketing with the media team.",
+      "My data background (Python, SQL, Power BI, automation) helps me spot opportunities earlier, cut manual work and make decisions faster."
+    ]
+  },
+  "roles": [
+    "Business Development",
+    "Client & Order Management",
+    "Lead Generation & Sales",
+    "Marketing & Social Media",
+    "Data Analytics & Automation"
+  ],
+  "whatIDo": [
+    {
+      "icon": "🤝",
+      "title": "Business Development",
+      "text": "Lead generation, client follow-ups and turning enquiries into confirmed orders."
+    },
+    {
+      "icon": "📦",
+      "title": "Client & Order Handling",
+      "text": "From taking the order to planning production with the General Manager and Manufacturing Head."
+    },
+    {
+      "icon": "👥",
+      "title": "Team & Projects",
+      "text": "Coordinating teams, running meetings, managing projects and training new employees."
+    },
+    {
+      "icon": "📣",
+      "title": "Marketing & Social Media",
+      "text": "Managing company social media and marketing with the media team to attract leads."
+    },
+    {
+      "icon": "📊",
+      "title": "Data & Reporting",
+      "text": "Power BI dashboards, MIS reports and sales analysis for faster decisions."
+    },
+    {
+      "icon": "⚙️",
+      "title": "Automation",
+      "text": "Auto-replies, task automation and scripted reports that cut manual work by 40%."
+    }
+  ],
+  "stats": [
+    {
+      "value": "exp",
+      "label": "Years of experience"
+    },
+    {
+      "value": "3",
+      "label": "Companies worked with"
+    },
+    {
+      "value": "40%",
+      "label": "Manual workload reduced"
+    },
+    {
+      "value": "30%",
+      "label": "Faster decision-making"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Hare Krishna Exports Pvt. Ltd.",
+      "link": "https://www.hk.co/",
+      "logo": "https://play-lh.googleusercontent.com/asd-BDb9GoFwRAZipl5Nyss9w5P0SI9gt1IBWglNXA4UdFi-TDfms8npqrXuBxYKFPTS",
+      "role": "Data Analyst (Business Development, Client Handling & Marketing)",
+      "location": "Surat, Gujarat",
+      "start": "Sep 2024",
+      "end": "Present",
+      "type": "Full-Time",
+      "about": "<strong>Harekrishna Exports Pvt. Ltd. (HK)</strong> is a Surat-based, family-run jewellery &amp; diamond manufacturing and exporting company. Producing over 500,000 carats annually and serving 80+ countries, HK is known for its vertically integrated, fair-pricing model and solar-powered facilities.",
+      "bullets": [
+        "Handle clients directly: generate leads, take orders and follow up, then work with the General Manager and Manufacturing Unit Head to plan and deliver each order.",
+        "Prepare manufacturing plans against orders received through lead generation, ensuring timely and accurate fulfilment.",
+        "Manage projects and coordinate with other teams; conduct team meetings to align on targets, priorities and progress.",
+        "Train and onboard new employees on processes, reporting tools and daily workflows.",
+        "Manage the organisation's social media and run marketing activity with the media team to build brand presence and generate leads.",
+        "Built automation such as auto-replies and task automation, and automated reports with Excel macros and Python, <strong>cutting manual workload by 40%</strong>.",
+        "Built real-time Power BI dashboards tracking sales, production and inventory; used sales analysis to find revenue opportunities.",
+        "Maintain organised business records, MIS reports and documentation for accurate, easily accessible reporting."
+      ]
+    },
+    {
+      "name": "K. Girdharlal International Pvt. Ltd.",
+      "link": "https://www.kgirdharlal.com/",
+      "logo": "https://res.cloudinary.com/kgdiamonds/image/upload/v1625656015/logo/37_footer.png",
+      "role": "Data Analyst – Pricing & Market Research",
+      "location": "Surat, Gujarat",
+      "start": "Jan 2024",
+      "end": "Aug 2024",
+      "type": "Full-Time",
+      "about": "<strong>K. Girdharlal International Pvt. Ltd.</strong> is a fourth-generation, India-based diamond manufacturer, globally active, with strong roots in ethical practices and sustainability.",
+      "bullets": [
+        "Developed a diamond price prediction model to improve pricing strategy and maximise profit.",
+        "Researched markets and competitors through automated data collection (Python), turning findings into actionable sales insights.",
+        "Designed and published market-trend and sales-performance dashboards used for planning and decision-making.",
+        "<strong>Reduced decision-making time by 30%</strong> through process automation and custom analytical tools."
+      ]
+    },
+    {
+      "name": "AIGGPA",
+      "link": "https://aiggpa.mp.gov.in/",
+      "logo": "https://static.mygov.in/saas/s3fs-saas/mp/mygov_16501129081531683.jpg",
+      "role": "Research & Data Intern",
+      "location": "Bhopal, Madhya Pradesh",
+      "start": "Jul 2023",
+      "end": "Aug 2023",
+      "type": "Internship",
+      "about": "<strong>Atal Bihari Vajpayee Institute of Good Governance and Policy Analysis (AIGGPA)</strong> is a government-run think tank and training institute in Madhya Pradesh that drives evidence-based policymaking through data analytics and evaluation.",
+      "bullets": [
+        "Analysed public-sentiment data on political parties and built data pipelines for large datasets.",
+        "Presented findings to government officials to support policy recommendations."
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "category": "business",
+      "label": "Business & Leadership",
+      "items": [
+        {
+          "name": "Business Development",
+          "emoji": "🚀"
+        },
+        {
+          "name": "Lead Generation",
+          "emoji": "🎯"
+        },
+        {
+          "name": "Client Handling",
+          "emoji": "🤝"
+        },
+        {
+          "name": "Order Management",
+          "emoji": "📦"
+        },
+        {
+          "name": "Team Management",
+          "emoji": "👥"
+        },
+        {
+          "name": "Team Leadership",
+          "emoji": "🧭"
+        },
+        {
+          "name": "Employee Training",
+          "emoji": "🎓"
+        },
+        {
+          "name": "Project Management",
+          "emoji": "🗂️"
+        },
+        {
+          "name": "Social Media Marketing",
+          "emoji": "📣"
+        },
+        {
+          "name": "Communication",
+          "emoji": "💬"
+        },
+        {
+          "name": "Market Research",
+          "emoji": "🔍"
+        },
+        {
+          "name": "File & Records Management",
+          "emoji": "🗄️"
+        }
+      ]
+    },
+    {
+      "category": "tools",
+      "label": "Tools & Analytics",
+      "items": [
+        {
+          "name": "Power BI",
+          "icon": "https://img.icons8.com/?size=100&id=QMTbsd0FVhHS&format=png&color=1A1A1A"
+        },
+        {
+          "name": "Advanced Excel / MS Office",
+          "icon": "https://img.icons8.com/?size=100&id=117062&format=png&color=1A1A1A"
+        },
+        {
+          "name": "Power Automate",
+          "icon": "ProjectImgs/PowerAutomate.png"
+        },
+        {
+          "name": "Google Analytics",
+          "icon": "https://img.icons8.com/?size=128&id=ZSt7LSFvNpZG&format=png"
+        },
+        {
+          "name": "MIS Reporting",
+          "emoji": "📋"
+        }
+      ]
+    },
+    {
+      "category": "programming",
+      "label": "Programming & ML",
+      "items": [
+        {
+          "name": "Python",
+          "icon": "https://img.icons8.com/ios-filled/48/000000/python.png"
+        },
+        {
+          "name": "SQL",
+          "icon": "https://img.icons8.com/ios-filled/48/000000/sql.png"
+        },
+        {
+          "name": "Web Scraping",
+          "emoji": "🕸️"
+        },
+        {
+          "name": "Data Pre-Processing",
+          "emoji": "🧹"
+        },
+        {
+          "name": "Predictive Modelling",
+          "emoji": "🔮"
+        }
+      ]
+    }
+  ],
+  "projectFilters": [
+    {
+      "key": "all",
+      "label": "All"
+    },
+    {
+      "key": "automation",
+      "label": "Automation"
+    },
+    {
+      "key": "data",
+      "label": "Data Analysis"
+    },
+    {
+      "key": "mobile",
+      "label": "Mobile"
+    }
+  ],
+  "projects": [
+    {
+      "title": "Business Automation (Auto-Reply & Tasks)",
+      "year": "2024–2025",
+      "category": "automation",
+      "image": "ProjectImgs/Automation-Workflow-Hub.png",
+      "images": [
+        "ProjectImgs/Automation-Workflow-Hub.png"
+      ],
+      "purpose": "Reduce repetitive client communication and routine task work in daily business operations.",
+      "technologies": "Power Automate, Excel Macros, Python",
+      "description": "Auto-replies and task automations that handle repetitive follow-ups and routine work, freeing time for client handling and sales. Together with automated reporting, this cut manual workload by <b>40%</b>."
+    },
+    {
+      "title": "Power BI Dashboards",
+      "year": "2023–2024",
+      "category": "data",
+      "image": "ProjectImgs/POWERBI/PB1.png",
+      "images": [
+        "ProjectImgs/POWERBI/PB1.png",
+        "ProjectImgs/POWERBI/PB2.jpg",
+        "ProjectImgs/POWERBI/PB3.jpg",
+        "ProjectImgs/POWERBI/PB4.jpg",
+        "ProjectImgs/POWERBI/PB5.jpg",
+        "ProjectImgs/POWERBI/PB6.png",
+        "ProjectImgs/POWERBI/PB7.png",
+        "ProjectImgs/POWERBI/PB8.png",
+        "ProjectImgs/POWERBI/PB9.png"
+      ],
+      "purpose": "Inventory management, sales tracking, production control and monthly performance evaluation.",
+      "technologies": "Power BI, SQL, Python",
+      "description": "A Business Intelligence suite giving a clear view of <b>sales, inventory, pricing, market trends, company performance and target achievement</b>. Real-time analytics and trend monitoring support production planning, operational efficiency and profitability."
+    },
+    {
+      "title": "Diamond Price Prediction",
+      "year": "2024",
+      "category": "data",
+      "image": "ProjectImgs/Diamond-price-prediction.png",
+      "images": [
+        "ProjectImgs/Diamond-price-prediction.png"
+      ],
+      "purpose": "Predict diamond prices from current market price and demand to support pricing and sales decisions.",
+      "technologies": "Python, Flask, Machine Learning (Decision Tree), HTML, CSS, JS",
+      "description": "An algorithm that predicts diamond prices by analysing past and market data, saving time on repetitive analysis across 37,000 diamond criteria."
+    },
+    {
+      "title": "Scraping & Automation",
+      "year": "2024",
+      "category": "automation",
+      "image": "ProjectImgs/webscraper-logo-header.png",
+      "images": [
+        "ProjectImgs/webscraper-logo-header.png"
+      ],
+      "purpose": "Automate data collection and formatting for faster decision-making.",
+      "technologies": "Python (Selenium, BeautifulSoup), Excel, PyAutoGUI, Macros",
+      "description": "Scrapes data from multiple websites, formats it in Excel and performs automated analysis to deliver concise, decision-ready reports."
+    },
+    {
+      "title": "Web Browser Extensions",
+      "year": "2024",
+      "category": "automation",
+      "image": "ProjectImgs/browser-extensions.png",
+      "images": [
+        "ProjectImgs/browser-extensions.png"
+      ],
+      "purpose": "Reduce manual searching by highlighting key data on websites.",
+      "technologies": "Java, JavaScript",
+      "description": "Browser extensions that automatically highlight important details during website research, saving time."
+    },
+    {
+      "title": "Twitter Sentiment Analysis",
+      "year": "2023",
+      "category": "data",
+      "image": "ProjectImgs/Twitter-Sentiment-Analysis-1.png",
+      "images": [
+        "ProjectImgs/Twitter-Sentiment-Analysis-1.png"
+      ],
+      "purpose": "Analyse public sentiment towards the state government and opposition parties.",
+      "technologies": "Python (Selenium), NLP, Excel",
+      "description": "Insights into public opinion on government policies and schemes using sentiment analysis, presented in Excel dashboards."
+    },
+    {
+      "title": "Uber Ride Predictive Modelling",
+      "year": "2023",
+      "category": "data",
+      "image": "ProjectImgs/Uber-Ride-Analytics-Roadmap.png",
+      "images": [
+        "ProjectImgs/Uber-Ride-Analytics-Roadmap.png"
+      ],
+      "purpose": "Research Uber ride cancellation prediction and fare estimation.",
+      "technologies": "Python, Power BI, Java",
+      "description": "Exploratory data analysis plus machine learning (linear and logistic regression, gradient boosting, decision trees) to build predictive models. Presented at IACIDS '23."
+    },
+    {
+      "title": "Complaint Cube",
+      "year": "2022",
+      "category": "mobile",
+      "image": "ProjectImgs/COMP-CUBE/user-app/1.png",
+      "images": [
+        "ProjectImgs/COMP-CUBE/user-app/1.png",
+        "ProjectImgs/COMP-CUBE/user-app/2.png",
+        "ProjectImgs/COMP-CUBE/user-app/3.png",
+        "ProjectImgs/COMP-CUBE/user-app/4.png",
+        "ProjectImgs/COMP-CUBE/user-app/5.png",
+        "ProjectImgs/COMP-CUBE/user-app/6.png",
+        "ProjectImgs/COMP-CUBE/user-app/7.png",
+        "ProjectImgs/COMP-CUBE/user-app/8.png",
+        "ProjectImgs/COMP-CUBE/user-app/9.png",
+        "ProjectImgs/COMP-CUBE/user-app/10.png"
+      ],
+      "projectLink": "https://github.com/ap-707/Complaint-Cube.git",
+      "purpose": "Mobile app to address local community issues.",
+      "technologies": "React Native, PHP, MySQL, Java",
+      "description": "A React Native app that lets users report community problems efficiently, with PHP and MySQL for data management."
+    }
+  ],
+  "education": [
+    {
+      "degree": "M.Sc. Data Science",
+      "school": "Christ (Deemed to be University), Pune, Maharashtra",
+      "years": "2022 – 2024"
+    },
+    {
+      "degree": "Bachelor of Computer Applications",
+      "school": "S.D. Jain International College, Surat, Gujarat",
+      "years": "2019 – 2022"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "IEEE TQCEBT '24 - Certificate of Presentation",
+      "platform": "IEEE Conference, CHRIST (Pune)",
+      "platform_icon": "Certificates/ieee-icon.png",
+      "link": "Certificates/IEEE Certificate.jpg",
+      "month":"March",
+      "year": 2024
+    },
+    {
+      "name": "Python Fundamentals",
+      "platform": "Great Learning",
+      "platform_icon": "ProjectImgs/Greatlearning.jpg",
+      "link": "https://d9jmtjs5r4cgq.cloudfront.net/ComplementaryCourseCertificate/849842/original/Ashish_Sureshbhai_Pipaliya20220308-18489-1c1sflr.jpg",
+      "month":"March",
+      "year": 2022
+    },
+    {
+      "name": "Introduction to Data Science",
+      "platform": "Infosys Springboard",
+      "platform_icon": "https://is2-ssl.mzstatic.com/image/thumb/Purple115/v4/54/17/94/54179444-aa7e-65b9-49f1-6517463659fe/source/512x512bb.jpg",
+      "pnglink": "11aPgN8H9W5nqKOeQjWFWroZCVEO9pBWO",
+      "month":"July",
+      "year": 2022
+    },
+    {
+      "name": "Probability and Statistics using Python",
+      "platform": "Infosys Springboard",
+      "platform_icon": "https://is2-ssl.mzstatic.com/image/thumb/Purple115/v4/54/17/94/54179444-aa7e-65b9-49f1-6517463659fe/source/512x512bb.jpg",
+      "pnglink": "11cdfiURLISD8vQ9bc1dUZ_FCItDX9wos",
+      "month":"September",
+      "year": 2022
+    },
+    {
+      "name": "Python For Data Science",
+      "platform": "Cognitive Class",
+      "platform_icon": "ProjectImgs/Cognitive classes.jpg",
+      "iframe": "https://courses.cognitiveclass.ai/certificates/993c983d36654b1086b2cbd9e2105d40",
+      "month": "January",
+      "year": 2023
+    },
+    {
+      "name": "Data Visualization With Power BI",
+      "platform": "Great Learning",
+      "platform_icon": "ProjectImgs/Greatlearning.jpg",
+      "link": "https://d9jmtjs5r4cgq.cloudfront.net/ComplementaryCourseCertificate/3393123/original/Ashish_Sureshbhai_Pipaliya20230924-73-1y628h9.jpg",
+      "month": "September",
+      "year": 2023
+    }
+  ],
+  "publication": {
+    "title": "Predictive Modelling for Uber Ride Cancellation and Price Estimation",
+    "venue": "Presented at IACIDS '23"
+  }
+}
